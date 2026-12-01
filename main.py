@@ -7,7 +7,9 @@ Writes the pitch text to entry.txt in MAKEFUN_OUTPUT_DIR
 import os
 from pathlib import Path
 
-TEXT = "PLACEHOLDER"
+TEXT = (
+    "This is not diet pizza. The crust is 240g flour kneaded with 200g cottage cheese, 1 egg and 20g whey, so it bakes chewy inside and crisp underneath on a hot 28cm tray. Over 120g tomato sauce go 200g cooked chicken breast strips, 140g mozzarella and 30g parmesan. One kilo, 176g protein, no protein powder taste. At 250°C for 13 minutes the parmesan freckles, the sauce goes jammy at the rim, and the first bite cracks, then pulls. Leftovers reheat in a dry pan, still crisp."
+)
 
 
 def main() -> None:
